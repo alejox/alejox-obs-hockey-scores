@@ -23,7 +23,7 @@ Plugin nativo para OBS Studio que muestra **un partido de hockey sobre hielo en 
 
 ## Instalación
 
-Descarga el archivo de tu sistema desde [Releases](https://github.com/alejox/obs-hockey-scores/releases) y sigue `INSTALL.txt`:
+Descarga el archivo de tu sistema desde [Releases](https://github.com/alejox/alejox-obs-hockey-scores/releases) y sigue `INSTALL.txt`:
 
 - **Windows**: cierra OBS y extrae la carpeta `obs-hockey-scores` en `C:\ProgramData\obs-studio\plugins\`.
 - **macOS** (Apple Silicon, macOS 13+): cierra OBS y copia `obs-hockey-scores.plugin` en `~/Library/Application Support/obs-studio/plugins/`. No está notarizado: si macOS lo bloquea, ejecuta `xattr -dr com.apple.quarantine ~/Library/Application\ Support/obs-studio/plugins/obs-hockey-scores.plugin`.

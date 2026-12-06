@@ -13,7 +13,7 @@ Native OBS Studio plugin that shows **a live ice hockey game**: the score with t
 
 ## Install
 
-Download your platform's file from [Releases](https://github.com/alejox/obs-hockey-scores/releases) and follow `INSTALL.txt`. Then in OBS: **Sources → + → Hockey · …**.
+Download your platform's file from [Releases](https://github.com/alejox/alejox-obs-hockey-scores/releases) and follow `INSTALL.txt`. Then in OBS: **Sources → + → Hockey · …**.
 
 ## Data
 
