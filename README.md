@@ -19,6 +19,7 @@ Plugin nativo para OBS Studio que muestra **un partido de hockey sobre hielo en 
   - **Hockey · Tabla de posiciones**: la conferencia del partido (PJ, G, P, PR y puntos), con sus dos equipos resaltados.
   - **Hockey · Resultados de la jornada**: los partidos del día en la liga.
 - **Fuentes conectadas**: con la casilla «Conectar con las demás fuentes de hockey», al cambiar el partido en una fuente cambian todas.
+- **Dock de repeticiones** (**Ver → Paneles → Hockey · Repeticiones**): atrasa o adelanta por las jugadas del partido y la Pista en vivo las repite con el disco en movimiento, mientras el Relato en vivo y la Evolución del marcador vuelven a ese momento con su marcador de entonces. Botones primera, anterior, repetir, siguiente y «VIVO»; línea del partido con los periodos, goles y penalizaciones (clic para ir a un momento); filtros Todas, Goles, Tiros y Penalizaciones; velocidad del disco; repetición automática de cada gol (vuelve al vivo a los 12 s); marca «REPETICIÓN · 2P 12:31» opcional; atajos de teclado en **Ajustes → Atajos**; y el botón para apoyar en Ko-fi.
 - **Se actualiza solo**: al abrir OBS revisa si hay versión nueva, muestra sus novedades y la instala al reiniciar.
 
 ## Instalación
