@@ -87,6 +87,9 @@ struct PanelView {
 	PanelTeam home, away;
 	QString status; // "2P 12:31", "INTERMEDIO", "SÁB 22 NOV 21:00"
 	bool live = false;
+	// A play on replay from the dock: `status` reads "REPETICIÓN · 2P 6:13" and is drawn
+	// in amber; the rink and the win probability show it as a badge of their own.
+	bool replay = false;
 	double blink = 1.0; // live dot
 	double pulse = 0.0; // 0..1, the latest shot's ring
 

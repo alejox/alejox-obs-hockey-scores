@@ -8,6 +8,7 @@ Native OBS Studio plugin that shows **a live ice hockey game**: the score with t
 
 - **League → Game**: NHL, NCAA (men's and women's), Olympics and the World Cup of Hockey, plus "🔴 Live now (all leagues)".
 - **9 sources**, each separate under "Sources → +": Scoreboard (6 designs, with period and clock), Live rink (top-down or arena perspective, every shot attempt where it was taken, the puck sliding to the net), Live play-by-play (in Spanish when OBS is in Spanish), Game stats, Score by period, Score flow, Game leaders (with photos), Standings and Today's results.
+- **Replay dock** (**View → Docks → Hockey · Replays**): go back to any play of the game and the Live rink replays it with the puck moving, while the Live play-by-play and Score flow go back to that moment with the score as it stood. First, previous, replay, next and "LIVE" buttons; a game line with the goals and penalties (click to replay the nearest play); All, Goals, Shots and Penalties filters; puck speed; automatic replay of every goal (back to live after 12 s); optional "REPLAY · 2P 6:13" mark; hotkeys in **Settings → Hotkeys**; and the Ko-fi support button.
 - **Linked sources**: change the game in one source and every linked one follows.
 - **Updates itself** and shows what each version brings.
 
